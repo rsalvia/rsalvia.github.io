@@ -134,3 +134,6 @@ td{border-bottom:1px solid var(--line);padding:10px 8px;vertical-align:top}
   .hero .role{font-size:20px;margin-bottom:12px}
   .hero .tags{margin-bottom:18px}
 }
+
+/* foto en Sobre mí */
+.avatar{display:block;width:112px;height:112px;border-radius:50%;object-fit:cover;margin-bottom:20px;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
